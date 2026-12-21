@@ -25,14 +25,14 @@
 
   <main id="contenuto" class="legal">
     <h1>Informativa sul trattamento dei dati personali</h1>
-    <p class="legal-updated">Ultimo aggiornamento: 2 dicembre 2026</p>
+    <p class="legal-updated">Ultimo aggiornamento: 21 dicembre 2026</p>
     <p>Informativa resa ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 («GDPR») per questo sito informativo e per il servizio FiscalSearch.</p>
 
     <section class="legal-summary" aria-labelledby="sintesi">
       <h2 id="sintesi">In sintesi</h2>
       <ul>
         <li>Fascicoli, documenti, letture OCR e risposte restano nell'archivio sul computer dello studio: il Titolare non vi accede.</li>
-        <li>Per l'elaborazione del riscontro documentale, il quesito e i passaggi dei documenti allegati transitano in memoria volatile sui server del Titolare verso il fornitore AI (attualmente OpenAI), non vengono salvati su disco e sono rimossi subito alla consegna o alla scadenza tecnica del turno.</li>
+        <li>Per l'elaborazione del riscontro documentale, il quesito e i passaggi dei documenti allegati transitano in memoria volatile sui server del Titolare verso il fornitore AI (OpenAI oppure, quando OpenAI non è disponibile, Anthropic), non vengono salvati su disco e sono rimossi subito alla consegna o alla scadenza tecnica del turno.</li>
         <li>Le ricerche sulle fonti pubbliche usano solo termini giuridici, senza nomi, codici fiscali o testo dei documenti; il calcolatore dei termini riceve solo parametri di calendario, senza note del fascicolo.</li>
         <li>Sui server del Titolare restano il conto, i dati fiscali di fatturazione, gli acquisti di credito e, per ogni richiesta, i soli metadati di consumo: fornitore, modello, quantità, costo ed esito.</li>
         <li>Il sito non usa cookie, strumenti di analisi o pubblicità.</li>
@@ -118,16 +118,17 @@
         <tbody>
           <tr><td>Aruba S.p.A.</td><td>Server del servizio FiscalSearch (gateway e motore di ricerca documentale)</td><td>Italia</td></tr>
           <tr><td>OpenAI</td><td>Modelli di intelligenza artificiale per l'elaborazione delle richieste</td><td>UE e Stati Uniti</td></tr>
+          <tr><td>Anthropic</td><td>Modelli di intelligenza artificiale di riserva, usati quando OpenAI non è disponibile</td><td>Stati Uniti e altri Paesi in cui il fornitore esegue i modelli</td></tr>
           <tr><td>Stripe</td><td>Elaborazione dei pagamenti</td><td>UE e Stati Uniti</td></tr>
         </tbody>
       </table>
     </div>
     <p>Il sito informativo è ospitato separatamente da GitHub tramite GitHub Pages; la consultazione delle pagine non invia domande o documenti ai fornitori AI. GitHub tratta i dati di navigazione secondo la propria informativa, che descrive anche i trasferimenti internazionali e i tempi di conservazione.</p>
-    <p>I fornitori sono designati responsabili o sub-responsabili del trattamento ai sensi dell'art. 28 GDPR. Il Titolare usa le API commerciali di OpenAI con archiviazione della risposta disabilitata (<code>store=false</code>) e termini che escludono, per impostazione predefinita, l'uso dei dati inviati per addestrare i modelli. Il fornitore AI può comunque conservare i dati per un periodo limitato a fini di sicurezza e prevenzione degli abusi, secondo i propri termini e la configurazione del progetto API. Eventuali ulteriori fornitori di modelli AI vengono introdotti solo previa comunicazione ai sensi dell'articolo 10.4 dei Termini del servizio.</p>
+    <p>I fornitori sono designati responsabili o sub-responsabili del trattamento ai sensi dell'art. 28 GDPR. Il Titolare usa le API commerciali di OpenAI con archiviazione della risposta disabilitata (<code>store=false</code>) e termini che escludono, per impostazione predefinita, l'uso dei dati inviati per addestrare i modelli. Quando OpenAI non risponde o limita le richieste, la stessa richiesta può essere inviata alle API commerciali di Anthropic, i cui termini escludono l'uso dei contenuti inviati per addestrare i modelli. Anthropic dichiara di cancellarli entro 30 giorni, salvo obblighi di legge o contenuti segnalati per violazione delle regole d'uso, che può conservare fino a 2 anni. Il fornitore AI può comunque conservare i dati per un periodo limitato a fini di sicurezza e prevenzione degli abusi, secondo i propri termini e la configurazione del progetto API. Eventuali ulteriori fornitori di modelli AI vengono introdotti solo previa comunicazione ai sensi dell'articolo 10.4 dei Termini del servizio.</p>
     <p>I dati possono essere comunicati anche a consulenti contabili, fiscali e legali del Titolare e alle autorità, quando la legge lo richiede. Non sono diffusi.</p>
 
     <h2 id="trasferimenti">6. Trasferimenti fuori dall'UE</h2>
-    <p>OpenAI e Stripe possono trattare i dati anche negli Stati Uniti. I trasferimenti avvengono sulla base della decisione di adeguatezza relativa all'EU-U.S. Data Privacy Framework, per i fornitori certificati, oppure delle clausole contrattuali standard approvate dalla Commissione europea (art. 46 GDPR).</p>
+    <p>OpenAI e Stripe possono trattare i dati anche negli Stati Uniti. I trasferimenti avvengono sulla base della decisione di adeguatezza relativa all'EU-U.S. Data Privacy Framework, per i fornitori certificati, oppure delle clausole contrattuali standard approvate dalla Commissione europea (art. 46 GDPR). Anthropic conserva i dati negli Stati Uniti e può elaborarli anche in altri Paesi: questi trasferimenti si basano sulle clausole contrattuali standard incorporate nel suo accordo sul trattamento dei dati.</p>
 
     <h2 id="conservazione">7. Conservazione</h2>
     <ul>

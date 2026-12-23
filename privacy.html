@@ -25,15 +25,15 @@
 
   <main id="contenuto" class="legal">
     <h1>Informativa sul trattamento dei dati personali</h1>
-    <p class="legal-updated">Ultimo aggiornamento: 21 dicembre 2026</p>
+    <p class="legal-updated">Ultimo aggiornamento: 23 dicembre 2026</p>
     <p>Informativa resa ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 («GDPR») per questo sito informativo e per il servizio FiscalSearch.</p>
 
     <section class="legal-summary" aria-labelledby="sintesi">
       <h2 id="sintesi">In sintesi</h2>
       <ul>
         <li>Fascicoli, documenti, letture OCR e risposte restano nell'archivio sul computer dello studio: il Titolare non vi accede.</li>
-        <li>Per l'elaborazione del riscontro documentale, il quesito e i passaggi dei documenti allegati transitano in memoria volatile sui server del Titolare verso il fornitore AI (OpenAI oppure, quando OpenAI non è disponibile, Anthropic), non vengono salvati su disco e sono rimossi subito alla consegna o alla scadenza tecnica del turno.</li>
-        <li>Le ricerche sulle fonti pubbliche usano solo termini giuridici, senza nomi, codici fiscali o testo dei documenti; il calcolatore dei termini riceve solo parametri di calendario, senza note del fascicolo.</li>
+        <li>Per l'elaborazione del riscontro documentale, il quesito e i passaggi dei documenti allegati transitano in memoria volatile sui server del Titolare verso il fornitore AI (OpenAI oppure, quando OpenAI non è disponibile, Anthropic), non vengono salvati su disco e sono rimossi alla conferma di ricezione o entro i tempi indicati al punto 7.</li>
+        <li>Le ricerche sulle fonti pubbliche usano termini giuridici: codici fiscali e partite IVA le bloccano, i nomi di persone e società riconosciuti sono tolti prima dell'invio; il calcolatore dei termini riceve solo parametri di calendario, senza note del fascicolo.</li>
         <li>Sui server del Titolare restano il conto, i dati fiscali di fatturazione, gli acquisti di credito e, per ogni richiesta, i soli metadati di consumo: fornitore, modello, quantità, costo ed esito.</li>
         <li>Il sito non usa cookie, strumenti di analisi o pubblicità.</li>
       </ul>
@@ -71,15 +71,15 @@
     <p>Domande, documenti caricati, letture automatiche (OCR), fascicoli, evidenze salvate e risposte sono conservati nella cartella dati dell'applicazione, sul computer dello studio. Restano sotto il controllo dello studio: il Titolare non vi accede e non ne gestisce la conservazione o la cancellazione.</p>
 
     <h3>2.2 Inviati per l'analisi</h3>
-    <p>Quando lo studio invia una richiesta, il testo del quesito e il testo estratto dai documenti allegati vengono elaborati dal motore documentale ospitato sui server del Titolare e trasmessi al fornitore del modello AI per selezionare ricerche e passaggi pertinenti. Sui server del Titolare i contenuti del turno restano esclusivamente in memoria volatile per la durata dell'elaborazione e fino alla conferma di ricezione dell'applicazione dello studio (o comunque fino alla scadenza tecnica del turno, con rimozione periodica automatica): non sono mai salvati su disco né nei database del servizio. Per ogni chiamata il registro del gateway conserva soltanto fornitore, modello, quantità consumate, costo ed esito.</p>
+    <p>Quando lo studio invia una richiesta, il testo del quesito e il testo estratto dai documenti allegati vengono elaborati dal motore documentale ospitato sui server del Titolare e trasmessi al fornitore del modello AI per selezionare ricerche e passaggi pertinenti. Sui server del Titolare i contenuti del turno restano esclusivamente in memoria volatile per la durata dell'elaborazione e fino alla conferma di ricezione dell'applicazione dello studio (o comunque entro i tempi indicati al punto 7, con rimozione periodica automatica): non sono mai salvati su disco né nei database del servizio. Per ogni chiamata il registro del gateway conserva soltanto fornitore, modello, quantità consumate, costo ed esito.</p>
     <p>Prima dell'invio ai modelli, l'app sostituisce sul computer dello studio i codici fiscali e le partite IVA riconoscibili nel testo; se ne trova uno non sostituito, blocca l'invio. I server del Titolare rifiutano a loro volta una richiesta che contiene un codice fiscale o una partita IVA validi. Nomi, indirizzi e gli altri dati del testo non vengono sostituiti: arrivano ai fornitori come scritti nel quesito e nei documenti.</p>
 
     <h3>2.3 Ricerche sulle fonti pubbliche e calcolo dei termini</h3>
-    <p>Le ricerche nelle fonti istituzionali sono eseguite dal server del Titolare usando solo termini giuridici, senza nomi, codici fiscali o testo riservato; i documenti del cliente non vengono mai inviati ai portali istituzionali. Per ridurre il carico sui portali pubblici e mantenere aggiornate le raccolte, il server utilizza una cache condivisa dei soli documenti pubblici istituzionali e un contatore aggregato dei soli identificativi ufficiali pubblici richiesti (come URN Normattiva o codici CELEX), privo di testi del cliente o riferimenti allo studio.</p>
+    <p>Le ricerche nelle fonti istituzionali sono eseguite dal server del Titolare usando termini giuridici; i documenti del cliente non vengono mai inviati ai portali istituzionali. Una ricerca che contiene un codice fiscale o una partita IVA validi è bloccata. I nomi di persone e società riconosciuti nel quesito sono tolti dalla ricerca prima dell'invio ai portali. Il riconoscimento è automatico e può non riconoscere un nome poco comune scritto senza titolo o qualifica: nel quesito conviene usare indicazioni generiche, come «il cliente» o «la società». Per ridurre il carico sui portali pubblici e mantenere aggiornate le raccolte, il server utilizza una cache condivisa delle risposte dei portali e un contatore aggregato dei soli identificativi ufficiali pubblici richiesti (come URN Normattiva o codici CELEX), privo di testi del cliente o riferimenti allo studio.</p>
     <p>Il calcolatore dei termini riceve dal computer dello studio esclusivamente parametri tecnici di calendario (data iniziale, durata, unità, tipologia di termine e sospensione feriale), senza testo libero, riferimenti di fascicolo o dati del cliente.</p>
 
     <h3>2.4 Conto, credito e pagamenti</h3>
-    <p>Per gestire il credito il Titolare tratta l'identificativo del conto e i relativi codici di accesso e recupero, conservati soltanto in forma non reversibile (hash); saldo, acquisti, movimenti e consumi; i dati fiscali di fatturazione forniti dallo studio (denominazione, partita IVA, codice fiscale, sede, codice destinatario SDI o PEC ed email). I pagamenti avvengono su pagine di Stripe: i dati della carta o del conto di pagamento non transitano né sono conservati sui server del Titolare.</p>
+    <p>Per gestire il credito il Titolare tratta l'identificativo del conto e i relativi codici di accesso e recupero, conservati soltanto in forma non reversibile (hash); saldo, acquisti, movimenti e consumi; versione dei Termini del servizio accettata a ogni acquisto, con data e ora; i dati fiscali di fatturazione forniti dallo studio (denominazione, partita IVA, codice fiscale, sede, codice destinatario SDI o PEC ed email). I pagamenti avvengono su pagine di Stripe: i dati della carta o del conto di pagamento non transitano né sono conservati sui server del Titolare.</p>
 
     <h3>2.5 Comunicazioni</h3>
     <p>Se scrivi al Titolare, sono trattati il tuo indirizzo email, il nome e il contenuto del messaggio.</p>
@@ -132,9 +132,9 @@
 
     <h2 id="conservazione">7. Conservazione</h2>
     <ul>
-      <li><strong>Contenuti delle richieste</strong> (quesiti, estratti di documenti allegati, risposte): non sono mai conservati su disco sui server del Titolare; restano in memoria volatile solo per la durata del turno, fino alla conferma di ricezione dell'applicazione dello studio e comunque non oltre la rimozione periodica automatica dopo la scadenza tecnica del turno (15 minuti dalla conclusione).</li>
+      <li><strong>Contenuti delle richieste</strong> (quesiti, estratti di documenti allegati, risposte): non sono mai conservati su disco sui server del Titolare; restano in memoria volatile solo per la durata del turno, fino alla conferma di ricezione dell'applicazione dello studio e comunque non oltre la rimozione periodica automatica: 15 minuti dalla conclusione per una risposta non ritirata o gratuita, 24 ore dalla prima consegna per una risposta addebitata di cui l'applicazione non ha confermato la ricezione, così lo studio può recuperarla.</li>
       <li><strong>Dati sul computer dello studio</strong>: restano sotto il controllo esclusivo dello studio.</li>
-      <li><strong>Cache di documenti pubblici istituzionali</strong>: contiene esclusivamente testi pubblici ufficiali acquisiti dai portali PA (con scadenza di 6–24 ore) e nessun dato personale dei clienti dello studio.</li>
+      <li><strong>Cache di documenti pubblici istituzionali</strong>: contiene le risposte dei portali e l'indirizzo della ricerca che le ha prodotte, con i soli termini inviati al portale (punto 2.3); non contiene quesiti né documenti dello studio. È valida 6 ore per le ricerche e 24 ore per i documenti. Se il portale non risponde può essere riusata per altre 48 ore e altri 14 giorni; le copie scadute sono poi eliminate, di regola entro 15 giorni dall'acquisizione.</li>
       <li><strong>Conto, acquisti, movimenti del credito e documenti contabili</strong>: per la durata del rapporto e per i dieci anni successivi, come previsto dalla normativa civilistica e fiscale.</li>
       <li><strong>Dettaglio dei consumi per chiamata</strong>: per la durata del rapporto e fino a 12 mesi dopo la sua cessazione, per gestire contestazioni e verifiche.</li>
       <li><strong>Comunicazioni di assistenza</strong>: fino a 24 mesi dall'ultima comunicazione.</li>
